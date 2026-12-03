@@ -120,7 +120,8 @@ while (again.ToLower() == "a" )
             }
             else
             {
-               
+                spaces = max - i - 1;
+                stars = 2*i - max + 2;
             }
             
             //vnitřní cyklus řídí vykreslování mezer
