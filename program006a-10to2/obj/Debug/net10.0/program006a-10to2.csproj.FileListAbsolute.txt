@@ -1,0 +1,15 @@
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/bin/Debug/net10.0/program006a-10to2
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/bin/Debug/net10.0/program006a-10to2.deps.json
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/bin/Debug/net10.0/program006a-10to2.runtimeconfig.json
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/bin/Debug/net10.0/program006a-10to2.dll
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/bin/Debug/net10.0/program006a-10to2.pdb
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/obj/Debug/net10.0/program006a-10to2.GeneratedMSBuildEditorConfig.editorconfig
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/obj/Debug/net10.0/program006a-10to2.AssemblyInfoInputs.cache
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/obj/Debug/net10.0/program006a-10to2.AssemblyInfo.cs
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/obj/Debug/net10.0/program006a-10to2.csproj.CoreCompileInputs.cache
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/obj/Debug/net10.0/program006a-10to2.sourcelink.json
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/obj/Debug/net10.0/program006a-10to2.dll
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/obj/Debug/net10.0/refint/program006a-10to2.dll
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/obj/Debug/net10.0/program006a-10to2.pdb
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/obj/Debug/net10.0/program006a-10to2.genruntimeconfig.cache
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/program006a-10to2/obj/Debug/net10.0/ref/program006a-10to2.dll
