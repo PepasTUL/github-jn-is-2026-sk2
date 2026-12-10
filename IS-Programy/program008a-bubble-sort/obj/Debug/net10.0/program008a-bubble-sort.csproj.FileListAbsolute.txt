@@ -1,0 +1,15 @@
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/bin/Debug/net10.0/program008a-bubble-sort
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/bin/Debug/net10.0/program008a-bubble-sort.deps.json
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/bin/Debug/net10.0/program008a-bubble-sort.runtimeconfig.json
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/bin/Debug/net10.0/program008a-bubble-sort.dll
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/bin/Debug/net10.0/program008a-bubble-sort.pdb
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.GeneratedMSBuildEditorConfig.editorconfig
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.AssemblyInfoInputs.cache
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.AssemblyInfo.cs
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.csproj.CoreCompileInputs.cache
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.sourcelink.json
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.dll
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/refint/program008a-bubble-sort.dll
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.pdb
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.genruntimeconfig.cache
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/ref/program008a-bubble-sort.dll
