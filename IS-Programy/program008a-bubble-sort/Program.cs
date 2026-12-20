@@ -124,7 +124,7 @@ while (again.ToLower() == "a" )
         Console.Write($"{myRandNumbs[i]}; ");
     }
 
-    Console.WriteLine();
+    Console.WriteLine();cd
     Console.WriteLine("================================");
     Console.WriteLine();
 

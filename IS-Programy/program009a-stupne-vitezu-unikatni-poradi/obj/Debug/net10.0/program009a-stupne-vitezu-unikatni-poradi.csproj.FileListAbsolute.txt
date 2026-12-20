@@ -1,0 +1,15 @@
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/obj/Debug/net10.0/program009a-stupne-vitezu-unikatni-poradi.GeneratedMSBuildEditorConfig.editorconfig
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/obj/Debug/net10.0/program009a-stupne-vitezu-unikatni-poradi.AssemblyInfoInputs.cache
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/obj/Debug/net10.0/program009a-stupne-vitezu-unikatni-poradi.AssemblyInfo.cs
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/obj/Debug/net10.0/program009a-stupne-vitezu-unikatni-poradi.csproj.CoreCompileInputs.cache
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/obj/Debug/net10.0/program009a-stupne-vitezu-unikatni-poradi.sourcelink.json
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/bin/Debug/net10.0/program009a-stupne-vitezu-unikatni-poradi
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/bin/Debug/net10.0/program009a-stupne-vitezu-unikatni-poradi.deps.json
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/bin/Debug/net10.0/program009a-stupne-vitezu-unikatni-poradi.runtimeconfig.json
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/bin/Debug/net10.0/program009a-stupne-vitezu-unikatni-poradi.dll
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/bin/Debug/net10.0/program009a-stupne-vitezu-unikatni-poradi.pdb
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/obj/Debug/net10.0/program009a-stupne-vitezu-unikatni-poradi.dll
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/obj/Debug/net10.0/refint/program009a-stupne-vitezu-unikatni-poradi.dll
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/obj/Debug/net10.0/program009a-stupne-vitezu-unikatni-poradi.pdb
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/obj/Debug/net10.0/program009a-stupne-vitezu-unikatni-poradi.genruntimeconfig.cache
+/home/sunsetpit/Dokumenty/aaa/github-jn-is-2026-sk2/IS-Programy/program009a-stupne-vitezu-unikatni-poradi/obj/Debug/net10.0/ref/program009a-stupne-vitezu-unikatni-poradi.dll
